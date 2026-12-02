@@ -1,6 +1,6 @@
 # Compila el plugin de código del mod (HashLink JIT) usando el SDK de HashLoader.
 # Desde esta carpeta:
-#   haxe build.hxml
+#   haxe plugin.hxml
 -cp ..\..\app\sdk
 -cp src
 -main ModMain
