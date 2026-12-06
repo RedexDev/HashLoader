@@ -46,10 +46,10 @@ my-mod/
 
 Files in `override/` are copied over `<bin>/` in `priority` order. Replaced files are backed up to `<mod>/originals/`. Extracted files are stored in `<bin>/.hashloader/mods/<id>-<version>/` and invalidated automatically when the `.hlmod` changes (tracked by modification timestamp and file size).
 
-## Plugin quick start (Haxe)
+## Build quick start (Haxe)
 
 ```hxml
-# plugin.hxml
+# build.hxml
 -cp src
 --main MyMod
 --hl code/main.hl
@@ -61,7 +61,7 @@ Files in `override/` are copied over `<bin>/` in `priority` order. Replaced file
 Compile with:
 
 ```bash
-haxe plugin.hxml
+haxe build.hxml
 ```
 
 ## Mod Runtime API (`hashloader.HashLoader`)
